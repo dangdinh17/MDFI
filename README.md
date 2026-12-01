@@ -28,6 +28,8 @@ python -m pip install tqdm lmdb pyyaml opencv-python scikit-image thop
 
 Please check [here](https://github.com/ryanxingql/mfqev2.0/wiki/MFQEv2-Dataset).
 
+For VVenC encoding, VTM decoding, prediction generation, and dataset folder layouts, see [the dataset preparation guide](preapare_dataset/README.md).
+
 ### 1.3. Create LMDB
 We now generate LMDB to speed up IO during training.
 ```bash
