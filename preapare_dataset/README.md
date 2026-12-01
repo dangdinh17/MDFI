@@ -33,7 +33,7 @@ python preapare_dataset/prepare_dataset.py --platform linux --input-dir data/MFQ
 On Windows, use `--platform windows` and your dataset path:
 
 ```powershell
-python preapare_dataset/prepare_dataset.py --platform windows --input-dir "D:\MFQEv2_dataset\train_108\raw" --QP 37 --workers 4
+python preapare_dataset/prepare_dataset.py --platform windows --input-dir "data\MFQEv2_dataset\train_108\raw" --QP 37 --workers 4
 ```
 
 Defaults: **50 FPS** (following the MFQEv2 preparation script) and `lowdelay_medium.cfg`. Use `--fps` to change FPS for the whole input folder, `--config` for another VVenC config, or `--output-dir` to save outputs elsewhere.
