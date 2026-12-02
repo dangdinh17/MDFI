@@ -44,8 +44,7 @@ CUDA_VISIBLE_DEVICES=0 python -m torch.distributed.launch --nproc_per_node=2 --m
 ```
 
 ## 3. Test         
-Pretrained models can be found here: [[GoogleDisk]]() and 
-
+Pretrained models can be found here: [[GoogleDisk]](https://www.kaggle.com/datasets/anginhok/mdfi-checkpoints/data) and [[Kaggle]](https://www.kaggle.com/datasets/anginhok/mdfi-checkpoints/data). 
 We utilize 1 NVIDIA Tesla V100 32GB for testing.
 ```bash
 python test_mdfi.py
